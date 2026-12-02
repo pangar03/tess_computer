@@ -1,0 +1,792 @@
+{
+    "settings": {
+        "osName": "Horizonte",
+        "osEdition": "Home Edition",
+        "lastSession": "2005-03-26T08:47",
+        "clock": "2005-03-26T08:47",
+        "wallpaper": "",
+        "sounds": {
+            "startup": "",
+            "notify": "",
+            "error": "",
+            "nudge": ""
+        }
+    },
+    "user": {
+        "id": "tess",
+        "name": "Tess Welles",
+        "screenName": "Tessie ★",
+        "email": "tessie12@hmail.com",
+        "personalMessage": "Vibrando alto y llegando lejos, nos vemos en la cima del exito xoxo",
+        "avatar": "img/perfiles/tess.jpg"
+    },
+    "contacts": [
+        {
+            "id": "amiga",
+            "name": "Sarah Myers",
+            "screenName": "Sarahh~~",
+            "email": "myerr_th23@hmail.com",
+            "group": "BFFS★",
+            "personalMessage": "No me busques, yo te busco ;)",
+            "avatar": "img/perfiles/amiga.jpg"
+        },
+        {
+            "id": "amigo",
+            "name": "Anthony Watson",
+            "screenName": "Thony",
+            "email": "anttwp@hmail.com",
+            "group": "BFFS★",
+            "personalMessage": "(DES)Ocupado",
+            "avatar": "img/perfiles/amigo.jpg"
+        },
+        {
+            "id": "tia",
+            "name": "Johanna Moorich",
+            "email": "jmoorich@hmail.com",
+            "group": "Familia",
+            "personalMessage": "Amor y Paz, con un poco de Felicidad-",
+            "avatar": "img/perfiles/tia.jpg"
+        },
+        {
+            "id": "companero",
+            "name": "Austin Johnson",
+            "screenName": "Austin J",
+            "email": "austinatordestroyer2334@hmail.com",
+            "group": "Colegio",
+            "personalMessage": "get rekdt, es broma, bros por encima de todo.",
+            "avatar": "img/perfiles/companero.jpg"
+        }
+    ],
+    "emails": {
+        "inbox": [
+            {
+                "sender": "Oficina de Admisiones <admisiones@cloverfield.edu>",
+                "recipient": "Tess Welles <tessie12@hmail.com>",
+                "date": "2005-02-08T10:15",
+                "subject": "Hemos recibido tu solicitud de admisión",
+                "content": "Buen dia Tess,\n\nHemos recibido su solicitud de admisión para cursar el programa universitario de Derecho y Estudios Judiciales con nosotros.\n\nCloverfield se toma muy enserio el tiempo de nuestros aplicantes, por lo que revisaremos con bastante rigurosidad su solicitud de ingreso. Esperamos poder brindarle respuesta rápidamente.\n\nMientras espera, la invitamos a leer nuestro *newsletter* semanal o bien, visitar el blog de nuestra universidad. Así podrá familiarizarse con el campus y diferentes actividades a realizar dentro de la ciudad.\n\nSi tienes alguna inquietud no dudes en comunicarte con Chellie, del área de relaciones al siguiente correo: c.alvarez@cloverfield.edu. Ella podrá darte asesorías o brindarte información al respecto de la universidad, la ciudad o incluso opciones de alojamiento para tu estancia.\n\nEsperamos que puedas ser parte de la comunidad Cloverfield.\n\nSinceramente,\nOficina de Admisiones",
+                "multimedia": []
+            },
+            {
+                "sender": "Oficina de Admisiones <admisiones@cloverfield.edu>",
+                "recipient": "Tess Welles <tessie12@hmail.com>",
+                "date": "2005-03-02T16:40",
+                "subject": "Citación a entrevista final",
+                "content": "Buen día Tess,\n\nNos encantó hablar por teléfono la semana pasada. Su perfil encaja perfectamente con lo que esperamos de cada uno de nuestros estudiantes en Cloverfield. Y por ende, nos complace informarle que se le ha otorgado la oportunidad de seguir con su proceso de admisión.\n\nTenemos entendido que habló personalmente con Chellie, por lo que conoce precisamente donde está la oficina de relaciones y admisión dentro de la universidad.\n\nLa entrevista se llevará a cabo el **martes** 15 de marzo en las oficinas de relaciones a las **2:45pm**. Es importante que llegue de manera puntual y se anuncie con la secretaría de la oficina.\n\nLuego de eso, esperamos poder darle respuesta en el plazo de 7 días hábiles.\n\nEsperamos tenga un excelente día,\nOficina de Admisiones",
+                "multimedia": []
+            },
+            {
+                "sender": "Sarah Myers <myerr_th23@hmail.com>",
+                "recipient": "Tess Welles <tessie12@hmail.com>",
+                "date": "2005-03-20T17:46",
+                "subject": "fotos del viernes!!",
+                "content": "Bueeeeeeenas!!\n\nAmigaaa, al fín pude lograr que Ant me diera las fotos.\n\nUGH!!!\n\nNO LE VUELVO A PEDIR QUE NOS PRESTE SU CAMARA.\n\nSe quejó todo el día que las fotos se veían mal, y que como se nos ocurría dejar que un desconocido usara su camara, tipo hello?????\n\nNo tenemos el equipo profesional amigo… Ughhh.\n\nBueno, ni modo. Acá te dejo las fotos.\n\nNo te olvides de llamarme a la noche, te tengo que contar algooooo!!\n\nAnthony se va a moriiiiir de envidia!\n\nXX",
+                "multimedia": [
+                    {
+                        "file": "img/correo/salida_1.jpg",
+                        "name": "DSC00412.JPG"
+                    },
+                    {
+                        "file": "img/correo/salida_2.jpg",
+                        "name": "DSC00415.JPG"
+                    },
+                    {
+                        "file": "img/fotos/carrito.jpg",
+                        "name": "DSC00421.JPG"
+                    },
+                    {
+                        "file": "img/fotos/mall.jpg",
+                        "name": "DSC00427.JPG"
+                    }
+                ]
+            },
+            {
+                "sender": "Oficina de Admisiones <admisiones@cloverfield.edu>",
+                "recipient": "Tess Welles <tessie12@hmail.com>",
+                "date": "2005-03-25T15:52",
+                "subject": "Resultado de tu solicitud de admisión",
+                "content": "Querida Tess,\n\nLe escribimos desde la oficina de admisiones de Cloverfield.\n\nNos da gusto informarle que el estado de su solicitud ha pasado a ser **ACEPTADO**.\n\nEn unos días uno de nuestros asesores de admisión se comunicará por teléfono con usted para terminar de concretar algunos detalles pendientes y documentos faltantes.\n\nTenga en cuenta que es importante terminar este proceso antes de las fechas estipuladas en el calendario académico. Puede consultar el calendario en nuestra página web.\n\nEnhorabuena,\nOficina de Admisión",
+                "multimedia": []
+            },
+            {
+                "sender": "Sarah Myers <myerr_th23@hmail.com>",
+                "recipient": "Tess Welles <tessie12@hmail.com>",
+                "date": "2005-03-27T20:14",
+                "subject": "Tess??",
+                "content": "Tess?\n\nDónde estas????\n\nFui a tu casa y no había nadie???\n\nLlámame porfa, escuché algo del río.",
+                "multimedia": []
+            },
+            {
+                "sender": "Anthony Watson <anttwp@hmail.com>",
+                "recipient": "Tess Welles <tessie12@hmail.com>",
+                "date": "2005-03-30T23:41",
+                "subject": "",
+                "content": "No puedo creer que todo se esfumara de la nada,\n\nAún no lo asimilo. Hace un par de días nos vimos luego de la escuela.\n\nSimplemente no lo entiendo ¿cómo pudo pasar?\n\nTess… Lo lamento tanto.\n\nSolo puedo decir que te extraño…\n\nSaber que no voy a volver a escucharte, es doloroso.\n\nPor ahora, esto es un hasta luego.\n\nTess, te quiero.\n\nAW—",
+                "multimedia": []
+            },
+            {
+                "sender": "Oficina de Admisiones <noreply@cloverfield.edu>",
+                "recipient": "Tess Welles <tessie12@hmail.com>",
+                "date": "2005-05-10T06:00",
+                "subject": "Recordatorio: documentos pendientes",
+                "content": "Querido/a Aplicante Cloverfield,\n\nLe recordamos envíar sus documentos pendientes antes de las fechas estipuladas para finalizar su proceso de admisión.\n\nRecuerde que este proceso previo es de suma importancia para poder realizar la matrícula correspondiente a los cursos curriculares.\n\nEste mensaje fue enviado de manera automática, por favor, no responda este correo.\n\nOficina de Admisión",
+                "multimedia": []
+            }
+        ],
+        "sent": [
+            {
+                "sender": "Tess <tessie12@hmail.com>",
+                "recipient": "Oficina de Admisiones <admisiones@cloverfield.edu>",
+                "date": "2005-03-03T21:10",
+                "subject": "RE: Citación a entrevista final",
+                "content": "Buenas noches,\n\nDeseo confirmar mi asistencia a la entrevista.\n\nIntentaré estar de manera puntual ese día.\n\nEstoy muy emocionada de seguir en el proceso, y trataré de comunicarme con Chellie para resolver algunas dudas que tengo adicionales.\n\nMuchas gracias,\nTess Welles.",
+                "multimedia": []
+            },
+            {
+                "sender": "Tess <tessie12@hmail.com>",
+                "recipient": "Sarah Myers <myerr_th23@hmail.com>",
+                "date": "2005-03-25T16:31",
+                "subject": "ADIVINA!!!",
+                "content": "Adivina?\n\nME ACEPTARON EN CLOVERFIELD!!\n\nO-M-G\n\nNo lo creo aún, y justamente!! Vamos al río mañanaaaaa.\n\nLes voy a contar a mis padres, es el momento perfecto!!!\n\nTe cuento más detalles mañana amiga ;)))\n\nXX",
+                "multimedia": []
+            }
+        ],
+        "drafts": [
+            {
+                "sender": "Tess <tessie12@hmail.com>",
+                "recipient": "Chellie Alvarez <c.alvarez@cloverfield.edu>",
+                "date": "2005-03-20T23:48",
+                "subject": "Consulta sobre colegios en la ciudad",
+                "content": "Buen día,\n\nSoy Tess, hablamos hace algunos días en el campus. Respecto a lo que habíamos hablado. Quisiera saber de casualidad si podrías indicarme acerca de los colegios disponibles cerca al lugar de estancia.\n\nEs para mi hermana menor.\n\nEsta",
+                "multimedia": []
+            }
+        ],
+        "spam": [
+            {
+                "sender": "Oficina Municipal de Whitefield <noticias@whitefield.gov>",
+                "recipient": "tessie12@hmail.com",
+                "date": "2005-01-02T08:00",
+                "subject": "Actividades para inicio de año",
+                "content": "Queridos ciudadanos de Whitefield,\n\nSabemos la importancia del inicio de año para todos ustedes, por eso, desde la oficina municipal hemos dedicado una buena cantidad de tiempo planeando actividades a realizar durante todo el mes de **Enero** especialmente para toda la familia.\n\nDisfruta de estas actividades en el parque de Blue Lake cerca al 23rd Parkway Avenue.\n\nTendremos Yoga especializada cada Martes y Miercoles del mes a las **9:00AM**\n\nTambién tendremos talleres de fotografía y de pintura en óleo (FECHAS POR CONFIRMAR).\n\nY finalmente, para cerrar con broche de oro, una maratón con ayuda de los ayuntamientos de los pueblos vecinos.\n\nAnimate a vivir un inicio de año al máximo en Whitefield.\n\nOficina Municipal de Whitefield.",
+                "multimedia": [
+                    {
+                        "file": "img/correo/spam_municipio.jpg",
+                        "inline": true
+                    }
+                ],
+                "read": false
+            },
+            {
+                "sender": "Thomas Hall <ofertas@thomashall.com>",
+                "recipient": "tessie12@hmail.com",
+                "date": "2005-01-15T12:00",
+                "subject": "¡Ofertas de invierno en Thomas Hall!",
+                "content": "En Thomas Hall nos tomamos el invierno\n\nVen y disfruta de descuentos de hasta el 50% en marcas seleccionadas de Thomas Hall.\n\nTendremos descuentos desde el 15 al 23 de Enero en todas nuestras tiendas.\n\nNo dejes que las deudas de navidad te impidan salir de compras este inicio de año.\n\nPorque en Thomas Hall, nos importa tu estilo, y más importante… ¡Cuidar tu bolsillo!\n\nAplican condiciones y restricciones",
+                "multimedia": [
+                    {
+                        "file": "img/correo/spam_thomas_hall.jpg",
+                        "inline": true
+                    }
+                ],
+                "read": false
+            }
+        ]
+    },
+    "messages": [
+        {
+            "with": "amiga",
+            "messages": [
+                {
+                    "sender": "amiga",
+                    "content": "Ugh! No puedo creer que ese bobo me haya quitado mi dinero TnT",
+                    "time": "2005-03-08T19:41"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Es un patán!",
+                    "time": "2005-03-08T19:42"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "La próxima vez que lo veams lo vamos a destruir! Te lo juro!.",
+                    "time": "2005-03-08T19:42"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Nope, no planeo acercarme a ese tipo más de 2 metros de distancia.",
+                    "time": "2005-03-08T19:44"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "Cobarde, así tratas a tu amiga?",
+                    "time": "2005-03-08T19:45"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "Había tarea?",
+                    "time": "2005-03-10T10:23"
+                },
+                {
+                    "sender": "tess",
+                    "content": "???",
+                    "time": "2005-03-10T10:24"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "La señorita Adams le dijo a Chris que esperaba que la tarea estuviera impecable en la primera clase.",
+                    "time": "2005-03-10T10:26"
+                },
+                {
+                    "sender": "tess",
+                    "content": "oh.. diablos.",
+                    "time": "2005-03-10T10:27"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "¡¿Cómo que OH DIABLOS?! TESS! Eras mi última esperanza (((:",
+                    "time": "2005-03-10T10:27"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "Sabes si Ant viene?",
+                    "time": "2005-03-10T10:31"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Enfermo…",
+                    "time": "2005-03-10T10:33"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "… Los odio (T o T)",
+                    "time": "2005-03-10T10:33"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "Escuchaste la canción?",
+                    "time": "2005-03-13T21:23"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Ando en eso, calma",
+                    "time": "2005-03-13T21:40"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "Me avisas",
+                    "time": "2005-03-13T21:41"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "???",
+                    "time": "2005-03-14T23:48"
+                },
+                {
+                    "sender": "tess",
+                    "content": "ZZZ",
+                    "time": "2005-03-15T08:21"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "COMO TE FUE????",
+                    "time": "2005-03-15T13:23"
+                },
+                {
+                    "sender": "tess",
+                    "content": "ES A LAS 2!!!!!",
+                    "time": "2005-03-15T13:24"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "pft, ok",
+                    "time": "2005-03-15T13:25"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "Como te fue?!?!?!?!?!",
+                    "time": "2005-03-15T17:32"
+                },
+                {
+                    "sender": "tess",
+                    "content": "No sé, siento que bien. Me preocupa es Lyra, la verdad no sé que va a pasar si logro quedar.",
+                    "time": "2005-03-15T17:40"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "TESS! Primero debes asegurar tu admisión… Ya si acaso, metes a Lyra en la maleta y te la llevas, no sé :D",
+                    "time": "2005-03-15T17:42"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Ja Ja",
+                    "time": "2005-03-15T17:43"
+                },
+                {
+                    "sender": "amiga",
+                    "content": ":P",
+                    "time": "2005-03-15T17:43"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "Listaaaaa?",
+                    "time": "2005-03-18T10:05"
+                },
+                {
+                    "sender": "tess",
+                    "content": "En eso ando… Que ha dicho Thony?",
+                    "time": "2005-03-18T10:07"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "No idea.",
+                    "time": "2005-03-18T10:08"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Que útil",
+                    "time": "2005-03-18T10:08"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "La más útil",
+                    "time": "2005-03-18T10:09"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "ACABO DE LEER TU CORREEEEEOOO. Tienes todo listo para la GRAAAAN revelación  :000",
+                    "time": "2005-03-25T20:58"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Todo bajo control ;)",
+                    "time": "2005-03-25T21:00"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "PERFEC-TO. Tienes todo friamente calculado, me encanta :D",
+                    "time": "2005-03-25T21:01"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Obveo ;)",
+                    "time": "2005-03-25T21:01"
+                },
+                {
+                    "sender": "tess",
+                    "content": "No sé cuando volvamos la verdad, voy a estar ocupada encargandome de unos documentos pendientes. Nos vemos el lunes??",
+                    "time": "2005-03-25T21:03"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "Obvi",
+                    "time": "2005-03-25T21:04"
+                },
+                {
+                    "sender": "tess",
+                    "content": "xx me voy a dormir",
+                    "time": "2005-03-25T21:05"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "??? Tess??? Viste el correo?",
+                    "time": "2005-03-28T07:58"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "Tess???",
+                    "time": "2005-03-28T15:20"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "Oh… Tess… Me acabo de enterar…",
+                    "time": "2005-03-29T18:12"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "No sé ni que hacer, es demasiado fuerte esto",
+                    "time": "2005-03-29T18:13"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "Hoy vi a Ant… No está bien. Creo que nadie lo está.",
+                    "time": "2005-03-30T21:47"
+                },
+                {
+                    "sender": "amiga",
+                    "content": "Hoy vi una mariposa, me recordó a ti…",
+                    "time": "2005-04-02T16:30"
+                }
+            ]
+        },
+        {
+            "with": "amigo",
+            "messages": [
+                {
+                    "sender": "amigo",
+                    "content": "Mucha suerte en tu entrevista ^^",
+                    "time": "2005-03-15T07:30"
+                },
+                {
+                    "sender": "amigo",
+                    "content": "Recuerda dormir temprano, eso ayuda a sentirte mejor después de un día tan agotador.",
+                    "time": "2005-03-15T07:31"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Gracias Thony.",
+                    "time": "2005-03-15T08:25"
+                },
+                {
+                    "sender": "amigo",
+                    "content": "Heyy, te vienes al Mall? Sarah va a estar allá, me pidió llevar mi camara y todo haha. Me encantaría si vienes también !!!",
+                    "time": "2005-03-16T18:10"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Claro! Creo que tengo tiempo… Tengo que hablar igual con mis padres– Pero igual, allá estaré!!",
+                    "time": "2005-03-16T18:14"
+                },
+                {
+                    "sender": "amigo",
+                    "content": "Hehehe perfecto, la verdad si te extrañaba. Con todo el lío de Cloverfield ha sido dificil contactarte ¬¬",
+                    "time": "2005-03-16T18:15"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Awww~ Trataré de no olvidarte Thony ^^",
+                    "time": "2005-03-16T18:17"
+                },
+                {
+                    "sender": "amigo",
+                    "content": "Que?! Como que no olvidarme??? ME estás matando?!",
+                    "time": "2005-03-16T18:17"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Anthony fue una gran persona… Jamás lo olvidaremos, vivirá en nuestros corazones…",
+                    "time": "2005-03-16T18:19"
+                },
+                {
+                    "sender": "amigo",
+                    "content": "(T o T) Cuando decía que no me olvidaras, no me refería a cuando muriera.",
+                    "time": "2005-03-16T18:20"
+                },
+                {
+                    "sender": "tess",
+                    "content": ";))",
+                    "time": "2005-03-16T18:20"
+                },
+                {
+                    "sender": "amigo",
+                    "content": "Acuerdaaaaate, Mall…",
+                    "time": "2005-03-17T20:02"
+                },
+                {
+                    "sender": "amigo",
+                    "content": "Día perfecto, fue hermoso compartir con ustedes <3.",
+                    "time": "2005-03-18T21:20"
+                },
+                {
+                    "sender": "tess",
+                    "content": "En efecto, un día precioso. Gracias por llevar la camara. Acuerdate de enviar las fotos xx.",
+                    "time": "2005-03-18T21:24"
+                },
+                {
+                    "sender": "amigo",
+                    "content": "No las he perdonado… Yo veré cuando las envío",
+                    "time": "2005-03-18T21:25"
+                },
+                {
+                    "sender": "tess",
+                    "content": ":))))))",
+                    "time": "2005-03-18T21:25"
+                },
+                {
+                    "sender": "amigo",
+                    "content": "…. seguramente pronto…",
+                    "time": "2005-03-18T21:27"
+                },
+                {
+                    "sender": "amigo",
+                    "content": "Viste las fotos?? Quedaste genial!!",
+                    "time": "2005-03-22T19:15"
+                },
+                {
+                    "sender": "amigo",
+                    "content": "Que tengas buen día en el rio!! <3",
+                    "time": "2005-03-26T08:12"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Claaaaaaaaaramente que lo tendré, gracias Thony ;))",
+                    "time": "2005-03-26T08:15"
+                },
+                {
+                    "sender": "amigo",
+                    "content": "T??",
+                    "time": "2005-03-28T08:03"
+                }
+            ]
+        },
+        {
+            "with": "tia",
+            "messages": [
+                {
+                    "sender": "tia",
+                    "content": "Por favor Tess llámame.",
+                    "time": "2005-03-11T14:10"
+                },
+                {
+                    "sender": "tess",
+                    "content": "lo siento tía, ocupada. te llamo en cuanto pueda",
+                    "time": "2005-03-11T16:45"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Hola tia! Hablé con mi mamá al respecto del tema de Cloverfield. Me dijo que tenías que decirme algo?",
+                    "time": "2005-03-12T17:20"
+                },
+                {
+                    "sender": "tia",
+                    "content": "Sobrina, Cloverfield es muy exigente, y tus papás no la tienen fácil para poder sostenerte si te vas a vivir sola. Vente con nosotros.",
+                    "time": "2005-03-12T17:23"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Tia, muchas gracias por la oferta, pero enserio, estamos bien. Mi madre me insiste en que estamos bien.",
+                    "time": "2005-03-12T17:26"
+                },
+                {
+                    "sender": "tia",
+                    "content": "pero te quieres llevar a Lyra tambien, no?",
+                    "time": "2005-03-12T17:27"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Si",
+                    "time": "2005-03-12T17:28"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Pero de ella me puedo hacer cargo.",
+                    "time": "2005-03-12T17:28"
+                },
+                {
+                    "sender": "tia",
+                    "content": "Estudiar y ser niñera?",
+                    "time": "2005-03-12T17:29"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Me las arreglaré",
+                    "time": "2005-03-12T17:31"
+                },
+                {
+                    "sender": "tia",
+                    "content": "Tess… por dios",
+                    "time": "2005-03-12T17:31"
+                },
+                {
+                    "sender": "tess",
+                    "content": "No te preocupes, todo bajo control xx",
+                    "time": "2005-03-12T17:33"
+                }
+            ]
+        },
+        {
+            "with": "companero",
+            "messages": [
+                {
+                    "sender": "companero",
+                    "content": "TT!!",
+                    "time": "2005-03-22T19:02"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Como vas?",
+                    "time": "2005-03-22T19:04"
+                },
+                {
+                    "sender": "companero",
+                    "content": "T, tienes la tarea de cálculo.",
+                    "time": "2005-03-22T19:04"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Solo escribes a tus compañeros para las tareas?",
+                    "time": "2005-03-22T19:05"
+                },
+                {
+                    "sender": "companero",
+                    "content": "Ya sabes como funciona esto T.",
+                    "time": "2005-03-22T19:06"
+                },
+                {
+                    "sender": "tess",
+                    "content": "…",
+                    "time": "2005-03-22T19:06"
+                },
+                {
+                    "sender": "companero",
+                    "content": "Será rápido. Necesito el orden de las respuestas del taller. Simple",
+                    "time": "2005-03-22T19:07"
+                },
+                {
+                    "sender": "tess",
+                    "content": "Bueh",
+                    "time": "2005-03-22T19:08"
+                },
+                {
+                    "sender": "tess",
+                    "content": "1A, 2C, 3A, 4A, 5B, 6C, 7B, 8B, 9B, 10A, 11C, 12 no sé, A o B.",
+                    "time": "2005-03-22T19:11"
+                },
+                {
+                    "sender": "companero",
+                    "content": "Diablos. Solo me faltaban la 10 11 y 12. Pero las que tenia estaban mal… Culpa de Chris!! Ugh.",
+                    "time": "2005-03-22T19:13"
+                },
+                {
+                    "sender": "tess",
+                    "content": ":P bueno, ni modo, buena suerte",
+                    "time": "2005-03-22T19:14"
+                },
+                {
+                    "sender": "companero",
+                    "content": "e.e",
+                    "time": "2005-03-22T19:14"
+                }
+            ]
+        }
+    ],
+    "documents": [
+        {
+            "name": "Carta de presentación - Cloverfield.doc",
+            "date": "2005-02-01",
+            "content": "Whitefield, 1 de febrero de 2005\n\nOficina de Admisiones\nUniversidad Cloverfield\n\n**Asunto: Carta de presentación – Programa de Derecho y Estudios Judiciales**\n\nEstimados señores:\n\nMi nombre es Tess Welles, tengo diecisiete años y curso el último año en Whitefield High School. Les escribo para presentar mi solicitud al programa de Derecho y Estudios Judiciales de la Universidad Cloverfield.\n\nCrecí en Whitefield, un pueblo donde todos se conocen y donde los problemas de una familia terminan siendo los problemas de todos. Allí aprendí que la justicia no empieza en un tribunal, sino en la mesa del comedor: en escuchar a todas las partes, en saber cuándo ceder y cuándo no. Quiero estudiar Derecho porque creo que nadie debería tener que elegir entre su familia y sus sueños por no conocer sus derechos.\n\nDurante los últimos tres años he formado parte del consejo estudiantil y del club de debate de mi escuela, con el que llegamos a la final regional el año pasado. También he sido voluntaria en la Oficina Municipal de Whitefield, ayudando a organizar actividades para las familias del pueblo. Estas experiencias me enseñaron a defender una idea con argumentos, pero sobre todo a escuchar.\n\nSé que Cloverfield es exigente, y eso es justamente lo que busco. Estoy dispuesta a trabajar duro, a mudarme a la ciudad y a dar lo mejor de mí en cada clase. Mi meta es llegar lejos, y quiero que mi hermana pequeña crezca viendo que es posible.\n\nAgradezco de antemano el tiempo dedicado a revisar mi solicitud. Quedo atenta a cualquier información adicional que necesiten.\n\nAtentamente,\n\nTess Welles\ntessie12@hmail.com"
+        },
+        {
+            "name": "Cosas que le voy a enseñar a ’nita.txt",
+            "date": "2005-03-19",
+            "content": "COSAS QUE LE VOY A ENSEÑAR A ’NITA\n(antes de irme!!!)\n\n1. montar bici sin rueditas (papá ya se rindió, me toca a mí)\n2. atarse los cordones solita. el conejito da la vuelta al árbol y se mete en el hoyo\n3. silbar con dos dedos\n4. hacer rebotar piedras en el agua. mínimo 4 saltos. récord actual: ella 2, yo 7 :)\n5. hacerse trenzas (para que deje de llorar cuando mamá la peina)\n6. que los monstruos del armario no existen. y si existen, que me llame\n7. leer cuentos sola (igual se los voy a seguir leyendo)\n8. que pedir perdón no te hace más pequeña\n9. que sí puede ser cirujana de todo. de niños, de ancianos y de caballos\n10. a no tenerle miedo a irse lejos\n\npendiente: convencer a mamá de que se venga conmigo"
+        }
+    ],
+    "pictures": [
+        {
+            "name": "sarah y yo - carrito.jpg",
+            "file": "img/fotos/carrito.jpg",
+            "date": "2005-03-18"
+        },
+        {
+            "name": "yo en el mall.jpg",
+            "file": "img/fotos/mall.jpg",
+            "date": "2005-03-18"
+        },
+        {
+            "name": "’nita.jpg",
+            "file": "img/fotos/nita.jpg",
+            "date": "2005-02-20"
+        },
+        {
+            "name": "casa.jpg",
+            "file": "img/fotos/casa.jpg",
+            "date": "2005-01-09"
+        }
+    ],
+    "recycleBin": [
+        {
+            "name": "Para ’nita (abrir cuando me vaya).doc",
+            "date": "2005-03-21",
+            "content": "’nita:\n\nSi estás leyendo esto es porque ya me fui a la universidad. No llores mucho, ¿ok? Bueno, un poquito sí, para saber que me extrañas.\n\nTe dejé mi caja de piedras redondas debajo de mi cama. Son nuestra fortuna, así que cuídalas bien. Cuando vuelva las vamos a contar, y si falta alguna ya sabes lo que te espera: cosquillas hasta que pidas perdón.\n\nTe prometo que voy a llamarte todos los domingos. Hazle caso a mamá, aunque no te deje ponerte el vestido azul cuando todavía está mojado. Y abraza mucho a papá, aunque se haga el serio. Él es el que más me va a extrañar, pero no lo va a decir.\n\nSigue haciendo preguntas, sigue corriendo, sigue subiéndote a todo. No dejes que nadie te diga que te quedes quieta.\n\nY acuérdate: aunque nos separemos, siempre nos vamos a amar. Eso no lo cambia ninguna distancia.\n\nTu hermana favorita (y única),\n’mana"
+        }
+    ],
+    "browser": {
+        "activeTab": 1,
+        "tabs": [
+            {
+                "layout": "portal",
+                "title": "hmail - Página de inicio",
+                "site": "hmail",
+                "url": "http://www.hmail.com/",
+                "date": "2005-03-27",
+                "color": "#2a5db0",
+                "headline": "Llega la primavera: los parques se llenan de visitantes",
+                "image": "img/web/portal.jpg",
+                "content": "Con el primer fin de semana de primavera, miles de familias salieron a disfrutar del sol en parques y senderos de toda la región. Los expertos recuerdan que el deshielo aumenta el caudal de ríos y arroyos durante estas semanas, y recomiendan precaución cerca del agua.\n\n**Además en hmail:** revisa tu bandeja de entrada, personaliza tu página de inicio y descarga la nueva versión de MessageIt.",
+                "menu": [
+                    "Noticias",
+                    "Deportes",
+                    "Entretenimiento",
+                    "Correo",
+                    "MessageIt",
+                    "Clima"
+                ],
+                "sideTitle": "Clima en Whitefield",
+                "side": "**11 °C** · Parcialmente nublado\nMañana: lluvias por la tarde, 9 °C\n\n**Lo más leído hoy**",
+                "links": [
+                    "10 tonos para tu celular que todos están descargando",
+                    "Cómo proteger tu PC de los virus que llegan por correo",
+                    "Horóscopo: lo que dicen los astros esta semana",
+                    "Fotos: los mejores looks de la entrega de premios de la música"
+                ]
+            },
+            {
+                "layout": "news",
+                "title": "Whitefield Herald - Sucesos",
+                "site": "Whitefield Herald",
+                "url": "http://www.whitefieldherald.com/sucesos/2005/03/27/rio-ashford.html",
+                "date": "2005-03-27",
+                "author": "Redacción Whitefield Herald",
+                "color": "#8a1c1c",
+                "headline": "Joven de 17 años muere arrastrada por la corriente del río Ashford",
+                "subheadline": "La tragedia ocurrió durante un paseo familiar en la zona de las cascadas. Su hermana menor fue rescatada por su padre.",
+                "image": "img/web/noticia_rio.jpg",
+                "caption": "La zona de Las Pozas, en el río Ashford, donde ocurrió el accidente. Las autoridades acordonaron el sendero este domingo.",
+                "content": "**WHITEFIELD.** Una joven de 17 años murió en la tarde del sábado tras ser arrastrada por la corriente del río Ashford, a unos 15 kilómetros al norte del pueblo, mientras pasaba el día con su familia.\n\nLa víctima fue identificada como Tess Welles, estudiante de último año de Whitefield High School. Según el reporte de la Oficina del Sheriff del condado, la joven y su hermana de seis años cayeron al agua cerca de la pequeña cascada que los vecinos conocen como Las Pozas, cuando una de las rocas de la orilla cedió.\n\nSu padre, Robert Welles, logró sacar a la menor del río sosteniéndose de una rama caída. La niña fue trasladada al Hospital General de Whitefield con un golpe en la cabeza y se encuentra estable. Pese a sus esfuerzos, no consiguió alcanzar a su hija mayor, que fue arrastrada río abajo.\n\nPersonas que se encontraban en la zona dieron aviso a los servicios de emergencia. Los equipos de rescate del condado localizaron el cuerpo de la joven al anochecer, aproximadamente un kilómetro corriente abajo.\n\n«El deshielo de estas semanas hace que el caudal sea mucho más fuerte de lo que aparenta», explicó un portavoz del Departamento de Bomberos, que pidió a los visitantes no acercarse a las rocas de la orilla durante la primavera.\n\nWhitefield High School informó que el lunes abrirá un espacio de acompañamiento para estudiantes y profesores. La familia ha pedido privacidad en estos momentos.",
+                "menu": [
+                    "Portada",
+                    "Local",
+                    "Sucesos",
+                    "Deportes",
+                    "Opinión",
+                    "Clasificados"
+                ],
+                "links": [
+                    "Blue Lake: más de 400 corredores en la maratón de enero",
+                    "Comienzan las obras de repavimentación en la 23rd Parkway Avenue",
+                    "Whitefield High prepara su feria de ciencias de primavera",
+                    "Vecinos piden más señalización en los senderos del río Ashford"
+                ]
+            },
+            {
+                "layout": "site",
+                "title": "Universidad Cloverfield - Admisiones",
+                "site": "Universidad Cloverfield",
+                "url": "http://www.cloverfield.edu/admisiones/",
+                "color": "#2e6b3a",
+                "headline": "Admisiones 2005",
+                "subheadline": "Tu futuro empieza en Cloverfield.",
+                "image": "img/web/universidad.jpg",
+                "caption": "Edificio central del campus Cloverfield.",
+                "content": "Bienvenido a la Oficina de Admisiones de Cloverfield. Cada año recibimos miles de solicitudes de todo el país, y revisamos cada una con el cuidado que merece.\n\n**Proceso de admisión**\n1. Envía tu solicitud antes del 15 de febrero.\n2. Si tu perfil avanza, te contactaremos por teléfono para una primera conversación.\n3. Entrevista final en el campus, en la Oficina de Relaciones.\n4. Respuesta en un plazo de 7 días hábiles.\n5. Los aspirantes aceptados deben enviar sus documentos pendientes y completar la matrícula antes de las fechas del calendario académico.\n\n**Programas destacados**\nDerecho y Estudios Judiciales · Medicina · Ingeniería · Artes y Humanidades · Administración\n\n**¿Vienes de fuera de la ciudad?**\nNuestra Oficina de Relaciones te asesora sobre alojamiento, transporte y colegios cercanos para tu familia. Escríbele a Chellie Alvarez: c.alvarez@cloverfield.edu",
+                "menu": [
+                    "Inicio",
+                    "Admisiones",
+                    "Programas",
+                    "Becas",
+                    "Vida en el campus",
+                    "Contacto"
+                ],
+                "sideTitle": "Fechas importantes",
+                "side": "**15 de febrero**: cierre de solicitudes\n**Marzo**: entrevistas finales\n**15 de junio**: fecha límite de documentos\n**1 de julio**: matrícula\n**22 de agosto**: inicio de clases",
+                "links": [
+                    "Calendario académico 2005-2006",
+                    "Becas y ayudas",
+                    "Alojamiento para estudiantes",
+                    "Blog de Cloverfield",
+                    "Newsletter semanal"
+                ]
+            }
+        ]
+    }
+}
